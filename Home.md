@@ -5,14 +5,12 @@ Create Covid-19 Update Bot project with python programming language in the Virtu
 ![Covid-19 Update Bot](https://github.com/AjayKumar59/Covid-19-update-bot/blob/master/covid-19.png)
 
 Covid-19 Update Bot project Code With Python 👇👇👇👇
-
-`  import requests
+`
+import requests 
 from win10toast import ToastNotifier
 import json
 import time
-
 def update():
-
     r = requests.get('https://coronavirus-19-api.herokuapp.com/all')
     data=r.json()
     text = f'Confirmed cases: {data["cases"]} \nDeaths: {data["deaths"]} \nRecovered : {data["recovered"]}'
@@ -20,7 +18,6 @@ def update():
         toast=ToastNotifier()
         toast.show_toast('Covid-19 update', text,duration=20)
         time.sleep(60)
-
 update() `
 
 
